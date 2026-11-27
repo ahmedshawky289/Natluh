@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahmedshawky289.github.io/Natluh/sitemap.xml

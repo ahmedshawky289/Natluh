@@ -3,9 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>نتلوه | القرآن الكريم</title>
+  <title>قراءة القرآن الكريم أونلاين | تصفح المصحف الشريف - نتلوه</title>
+  <meta name="description" content="اقرأ القرآن الكريم أونلاين وتصفح سور المصحف الشريف من الفاتحة إلى الناس عبر موقع نتلوه، مع تجربة قراءة مناسبة للهاتف والكمبيوتر.">
+  <meta name="keywords" content="قراءة القرآن الكريم, القرآن الكريم أونلاين, المصحف الشريف, تصفح المصحف, سور القرآن الكريم, قراءة القرآن من الهاتف, نتلوه">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="نتلوه">
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:title" content="قراءة القرآن الكريم أونلاين | تصفح المصحف الشريف - نتلوه">
+  <meta property="og:description" content="اقرأ القرآن الكريم أونلاين وتصفح سور المصحف الشريف من الفاتحة إلى الناس عبر موقع نتلوه، مع تجربة قراءة مناسبة للهاتف والكمبيوتر.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="قراءة القرآن الكريم أونلاين | تصفح المصحف الشريف - نتلوه">
+  <meta name="twitter:description" content="اقرأ القرآن الكريم أونلاين وتصفح سور المصحف الشريف من الفاتحة إلى الناس عبر موقع نتلوه، مع تجربة قراءة مناسبة للهاتف والكمبيوتر.">
+  <link rel="icon" href="logo.png" type="image/png">
   <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="images/favicon.ico" type="image/x-icon">
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Rakkas&display=swap" rel="stylesheet">
   <style>
     html, body {
@@ -82,16 +93,66 @@
     }
     .quran-container {
       width: 100%;
-      max-width: 1000px;
+      max-width: 1100px;
+      margin-inline: auto;
       display: flex;
-      justify-content: center;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
     }
-    iframe {
+    .pdf-actions {
       width: 100%;
-      max-width: 900px;
-      height: 800px;
-      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .pdf-action {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0.65rem 1.15rem;
+      border: 1px solid #ad8b50;
       border-radius: 10px;
+      background: #1a1a1a;
+      color: #e6c200;
+      text-decoration: none;
+      font-weight: 700;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .pdf-action:hover,
+    .pdf-action:focus-visible {
+      background: #ad8b50;
+      color: #121212;
+      outline: none;
+    }
+    .pdf-viewer {
+      display: block;
+      width: 100%;
+      height: min(82vh, 1100px);
+      min-height: 560px;
+      border: 1px solid rgba(173, 139, 80, 0.65);
+      border-radius: 12px;
+      overflow: hidden;
+      background: #fff;
+    }
+    .pdf-viewer object {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .pdf-fallback {
+      padding: 1.25rem;
+      color: #121212;
+      text-align: center;
+      line-height: 1.8;
+    }
+    .pdf-fallback a {
+      color: #654b1f;
+      font-weight: 700;
     }
     footer {
       background-color: rgba(0, 0, 0, 0.6);
@@ -118,8 +179,17 @@
       p {
         font-size: 0.9rem;
       }
-      iframe {
-        height: 600px;
+      .pdf-viewer {
+        height: 76vh;
+        height: 76svh;
+        min-height: 480px;
+      }
+      .pdf-actions {
+        gap: 0.5rem;
+      }
+      .pdf-action {
+        flex: 1 1 145px;
+        padding-inline: 0.75rem;
       }
       nav .logo {
         width: 60px;
@@ -127,6 +197,17 @@
       }
       nav {
         flex-direction: column;
+      }
+    }
+    @media (max-width: 480px) {
+      .pdf-viewer {
+        height: 70vh;
+        height: 70svh;
+        min-height: 420px;
+        border-radius: 8px;
+      }
+      .pdf-fallback {
+        padding: 0.8rem;
       }
     }
   </style>
@@ -137,14 +218,14 @@
     <a href="index.html">الرئيسية</a>
     <a href="azkar.html">الأذكار</a>
     <a href="sheikhs.html">القارئ</a>
-    <a href="مواقيت الصلاة.html">مواقيت الصلاة</a>
+    <a href="prayer-times.html">مواقيت الصلاة</a>
     <a href="quran.html">القرآن الكريم</a>
   </nav>
 
   <main>
     <div class="header-section">
       <div class="content">
-        <h1>مرحبا في قسم قراءة القرآن الكريم</h1>
+        <h1>قراءة القرآن الكريم أونلاين</h1>
         <div class="ayah">
           <p>﴿ كِتَابٌ أَنْزَلْنَاهُ إِلَيْكَ مُبَارَكٌ لِيَدَّبَّرُوا آيَاتِهِ وَلِيَتَذَكَّرَ أُولُو الْأَلْبَابِ ﴾</p>
           <p style="font-size: 0.9rem; color: #ad8b50; margin-top: 0.5rem;">سورة ص - الآية 29</p>
@@ -152,9 +233,25 @@
       </div>
     </div>
 
-    <div class="quran-container">
-      <iframe src="https://quran.com/1"></iframe>
-    </div>
+    <section class="quran-container" aria-label="المصحف الشريف">
+      <div class="pdf-actions">
+        <a class="pdf-action" href="Holy-Quran-Mushaf.pdf" target="_blank" rel="noopener">
+          فتح المصحف في نافذة جديدة
+        </a>
+        <a class="pdf-action" href="Holy-Quran-Mushaf.pdf" download>
+          تحميل المصحف PDF
+        </a>
+      </div>
+      <div class="pdf-viewer">
+        <object data="Holy-Quran-Mushaf.pdf#view=FitH" type="application/pdf" aria-label="المصحف الشريف بصيغة PDF">
+          <div class="pdf-fallback">
+            <p>قد لا يدعم متصفحك عرض ملفات PDF داخل الصفحة.</p>
+            <p><a href="Holy-Quran-Mushaf.pdf" target="_blank" rel="noopener">افتح المصحف في نافذة جديدة</a> أو
+              <a href="Holy-Quran-Mushaf.pdf" download>حمّل ملف المصحف</a>.</p>
+          </div>
+        </object>
+      </div>
+    </section>
   </main>
 
   

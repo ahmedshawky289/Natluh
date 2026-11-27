@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>مواقيت الصلاة اليوم | الفجر والظهر والعصر والمغرب والعشاء - نتلوه</title>
+  <meta name="description" content="تابع مواقيت الصلاة اليومية للفجر والشروق والظهر والعصر والمغرب والعشاء في المدن المتاحة، واعرف موعد الصلاة التالية عبر موقع نتلوه.">
+  <meta name="keywords" content="مواقيت الصلاة, مواقيت الصلاة اليوم, مواعيد الصلاة, أوقات الصلاة, موعد أذان الفجر, موعد أذان المغرب, مواقيت الصلاة القاهرة, نتلوه">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="نتلوه">
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:title" content="مواقيت الصلاة اليوم | الفجر والظهر والعصر والمغرب والعشاء - نتلوه">
+  <meta property="og:description" content="تابع مواقيت الصلاة اليومية للفجر والشروق والظهر والعصر والمغرب والعشاء في المدن المتاحة، واعرف موعد الصلاة التالية عبر موقع نتلوه.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="مواقيت الصلاة اليوم | الفجر والظهر والعصر والمغرب والعشاء - نتلوه">
+  <meta name="twitter:description" content="تابع مواقيت الصلاة اليومية للفجر والشروق والظهر والعصر والمغرب والعشاء في المدن المتاحة، واعرف موعد الصلاة التالية عبر موقع نتلوه.">
+  <link rel="icon" href="logo.png" type="image/png">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&amp;family=Rakkas&amp;display=swap" rel="stylesheet"/>
+<style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html, body {
+      min-height: 100vh;
+      font-family: 'Cairo', sans-serif;
+      background-color: #121212;
+      color: #ad8b50;
+      display: flex;
+      flex-direction: column;
+    }
+    h1 {
+      font-family: 'Rakkas', cursive;
+      font-size: 2.5rem;
+      margin: 1rem 0;
+    }
+    h2 {
+      font-size: 1.3rem;
+      margin: 0.5rem 0;
+    }
+    .ayah {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #e6c200;
+      margin: 1rem 0;
+      padding: 1rem;
+      background-color: #1a1a1a;
+      border-radius: 10px;
+      border-right: 4px solid #ad8b50;
+    }
+    .prayer-times {
+      width: 100%;
+      padding: 1rem;
+      overflow-x: auto;
+    }
+    .prayer-table {
+      width: 100%;
+      max-width: 900px;
+      margin: 0 auto;
+      border-collapse: collapse;
+      background-color: #1a1a1a;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    }
+    .prayer-table th, .prayer-table td {
+      padding: 1rem;
+      border: 1px solid #ad8b50;
+      text-align: center;
+    }
+    .prayer-table th {
+      background-color: #ad8b50;
+      color: #121212;
+      font-weight: bold;
+    }
+    .prayer-table td {
+      color: #ad8b50;
+    }
+    .prayer-table tr:hover {
+      background-color: #2a2a2a;
+    }
+    .error-message {
+      color: #e6c200;
+      margin-top: 1rem;
+      text-align: center;
+    }
+    
+  
+  nav {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: space-around;
+      background-color: rgba(0, 0, 0, 0.8);
+      padding: 1rem;
+  }
+  nav .logo {
+      width: 60px;
+      height: 60px;
+      margin: 0 1rem;
+  }
+  nav a {
+      color: #ad8b50;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+  }
+  nav a:hover {
+    color: white;
+  }
+  
+  main{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    flex-direction: row;
+    padding: 2rem 1rem;
+    gap: 2rem;
+    flex: 1;
+  }
+  
+  main .content {
+    max-width: 500px;
+  }
+  
+  main img {
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+  }
+  
+  main h1 {
+    margin: 0;
+  }
+
+  .main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 1rem;
+  }
+
+  footer {
+    background-color: rgba(0, 0, 0, 0.6);
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.9rem;
+    border-top: 1px solid #ad8b50;
+    margin-top: auto;
+  }
+  footer p {
+    margin: 0.5rem 0;
+    font-size: 0.9rem;
+  }
+  .mo {
+    text-align: center;
+    padding: 1rem;
+    color: #ad8b50;
+    font-size: 1.2rem;
+    font-family: 'Rakkas', cursive;
+    background-color: #121212;
+    width: 100%;
+    margin: 0;
+  }
+
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+  }
+  
+  main {
+    flex-direction: column;
+    padding: 1rem;
+  }
+
+  main img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .prayer-table th, .prayer-table td {
+    padding: 0.7rem;
+    font-size: 0.9rem;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  h2 {
+    font-size: 1rem;
+  }
+}
+</style>
+</head>
+<body>
+  <nav>
+    <img src="logo.png" alt="لوجو نتلوه" class="logo">
+    <a href="index.html">الرئيسية</a>
+    <a href="azkar.html">الأذكار</a>
+    <a href="sheikhs.html">القارئ</a>
+    <a href="prayer-times.html">مواقيت الصلاة</a>
+    <a href="quran.html">القرآن الكريم</a>
+  </nav>
+
+<main>
+<div class="ayah">
+          <p>﴿ وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ وَأَطِيعُوا الرَّسُولَ لَعَلَّكُمْ تُرْحَمُونَ﴾</p>
+          <p style="font-size: 0.9rem; color: #ad8b50; margin-top: 0.5rem;">سورة النور - الآية 56 </p>
+        </div>
+
+
+
+    
+    <img src="sajed.png" alt="مواقيت الصلاة" class="hero-image">
+</main>
+
+<div class="main-content">
+    <h1 id="hijri-title">مواقيت الصلاة</h1>
+    <h2 id="prayer-date">مواقيت الصلاة ليوم ...</h2>
+
+    <div class="prayer-times">
+    <table class="prayer-table">
+  <thead>
+  <tr>
+  <th>الصلاة</th>
+  <th>القاهرة</th>
+  <th>المنصورة</th>
+  <th>أسوان</th>
+  </tr>
+  </thead>
+  <tbody id="prayer-times-body">
+  <tr><td>الفجر</td><td id="fajr-cairo">...</td><td id="fajr-mansoura">...</td><td id="fajr-aswan">...</td></tr>
+  <tr><td>الشروق</td><td id="sunrise-cairo">...</td><td id="sunrise-mansoura">...</td><td id="sunrise-aswan">...</td></tr>
+  <tr><td>الظهر</td><td id="dhuhr-cairo">...</td><td id="dhuhr-mansoura">...</td><td id="dhuhr-aswan">...</td></tr>
+  <tr><td>العصر</td><td id="asr-cairo">...</td><td id="asr-mansoura">...</td><td id="asr-aswan">...</td></tr>
+  <tr><td>المغرب</td><td id="maghrib-cairo">...</td><td id="maghrib-mansoura">...</td><td id="maghrib-aswan">...</td></tr>
+  <tr><td>العشاء</td><td id="isha-cairo">...</td><td id="isha-mansoura">...</td><td id="isha-aswan">...</td></tr>
+  </tbody>
+  </table>
+  </div>
+  <p class="error-message" id="error-message" style="display:none;"></p>
+</div>
+
+  <div class="mo">صَلَّى عَلَـيَّ النبيﷺ</div>
+  <footer>
+    <p>&copy; 2024 موقع نتلوه - جميع الحقوق محفوظة</p>
+    <p>منصة دينية لتلاوة القرآن الكريم والأذكار اليومية</p>
+  </footer>
+
+<script>
+    const cities = [
+      { name: 'Cairo', arabic: 'القاهرة' },
+      { name: 'Mansoura', arabic: 'المنصورة' },
+      { name: 'Aswan', arabic: 'أسوان' }
+    ];
+
+    const hijriMonths = {
+      1: "محرم",
+      2: "صفر",
+      3: "ربيع الأول",
+      4: "ربيع الآخر",
+      5: "جمادى الأولى",
+      6: "جمادى الآخرة",
+      7: "رجب",
+      8: "شعبان",
+      9: "رمضان",
+      10: "شوال",
+      11: "ذو القعدة",
+      12: "ذو الحجة"
+    };
+
+    function convertTo12Hour(time) {
+      const [hours, minutes] = time.split(':');
+      let h = parseInt(hours);
+      const period = h >= 12 ? 'م' : 'ص';
+      h = h % 12 || 12;
+      return `${h}:${minutes} ${period}`;
+    }
+
+    async function fetchPrayerTimesForCity(city) {
+      try {
+        const response = await fetch(`https://api.aladhan.com/v1/timingsByCity?city=${city.name}&country=Egypt&method=5`);
+        const data = await response.json();
+        const timings = data.data.timings;
+        const date = data.data.date;
+
+        if (city.name === 'Cairo') {
+          const hijriDay = date.hijri.day;
+          const hijriMonth = hijriMonths[parseInt(date.hijri.month.number)];
+          const hijriYear = date.hijri.year;
+          document.getElementById('hijri-title').textContent = `مواقيت الصلاة - ${hijriDay} ${hijriMonth} ${hijriYear} هـ`;
+          document.getElementById('prayer-date').textContent = `مواقيت الصلاة ليوم ${date.readable}`;
+        }
+
+        const ids = {
+          Fajr: `fajr-${city.name.toLowerCase()}`,
+          Sunrise: `sunrise-${city.name.toLowerCase()}`,
+          Dhuhr: `dhuhr-${city.name.toLowerCase()}`,
+          Asr: `asr-${city.name.toLowerCase()}`,
+          Maghrib: `maghrib-${city.name.toLowerCase()}`,
+          Isha: `isha-${city.name.toLowerCase()}`
+        };
+
+        for (const key in ids) {
+          const el = document.getElementById(ids[key]);
+          if (el) el.textContent = convertTo12Hour(timings[key]);
+        }
+      } catch (error) {
+        console.error(`Error fetching data for ${city.name}:`, error);
+        document.getElementById('error-message').style.display = 'block';
+        document.getElementById('error-message').textContent = 'حدث خطأ أثناء تحميل مواقيت الصلاة. حاول لاحقًا.';
+      }
+    }
+
+    window.onload = () => {
+      cities.forEach(city => fetchPrayerTimesForCity(city));
+    };
+</script>
+  <script src="scripts.js"></script>
+</body>
+</html>
